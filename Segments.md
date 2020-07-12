@@ -41,8 +41,8 @@
  ## Properties
  | Text                |  Description |
 | ------------------  |  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| water               |  (XL only) Whether the segment is "underwater" and will cause the same effects to players that are within the segment as [water does to players that touch it](Texture#Behaviors). |
-| lava                |  (XL only) Whether the segment is "under lava" and will cause the same effects to players that are within the segment as [lava does to players that touch it](Texture#Behaviors). |
+| water               |  (XL only) Whether the segment is "underwater" and will cause the same effects to players that are within the segment as [water does to players that touch it](Texture#Special-Behaviors). |
+| lava                |  (XL only) Whether the segment is "under lava" and will cause the same effects to players that are within the segment as [lava does to players that touch it](Texture#Special-Behaviors). |
 | light fog           |  (XL only) Whether the segment should be filled by a light fog. |
 | dense fog           |  (XL only) Whether the segment should be filled by a dense fog. |
 | blocked             |  (XL only) If checked, players will be blocked from entering the segment. |
@@ -71,8 +71,8 @@
 | add reactor        |  Same as _add_, but the new segment is made a reactor segment. Note that this does not automatically add the reactor object itself, which is also required. |
 | delete             |  Deletes the currently selected segment from the level. |
 | other segment      |  Swaps the selection between the current and other segment, making the other segment the current selection and vice versa. |
-| split (7 segs)     |  Splits the current segment into 7 segments like so: <br> ![https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/split7.png](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/split7.png)  <br> The split segment will remain connected to all sides as before. |
-| split (8 segs)     |  Splits the current segment into 8 segments like so, and automatically marks all newly created points: <br> <imgs rc="https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/split8.png" width="150px">  <br> The split segment will be separated from the sides it was connected with before. |
+| split (7 segs)     |  Splits the current segment into 7 segments like so: <br> <img src="https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/split7.png" width="300px">  <br> The split segment will remain connected to all sides as before. |
+| split (8 segs)     |  Splits the current segment into 8 segments like so, and automatically marks all newly created points: <br> <img src="https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/split8.png" width="300px">  <br> The split segment will be separated from the sides it was connected with before. |
 | make wedge         |  (XL-exclusive) Make the current segment a wedge (triangular prism). The selected side is replaced with a line passing through its middle. |
 | make pyramid       |  (XL-exclusive) Make the current segment a pyramid shape. The selected side is replaced with a point. |
 |  |
