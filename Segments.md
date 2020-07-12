@@ -63,10 +63,7 @@
  ## Add & Delete
  | Text               |  Description |
 | -----------------  |  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| add                |  Adds a standard segment that is connected to the currently selected side. The size of the segment depends on the segment addition mode currently selected from the [toolbar](Toolbar):
-* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddNormal.png)  _Normal_: the new segment will extend 20 units from the side the new segment is created from, and the opposite side will be a 20x20 unit square. With standard 20x20x20 cubes, this results in normal 20x20x20 cubes. default
-* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddExtended.png)  _Extended_: the new segment will preserve the shape of the side it is created from and will extend for as long as the selected segment (based on an average length of a normal from the side)
-* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddMirrored.png)  _Mirrored_: the new segment will be a mirror image of the selected segment around the currently selected side |
+| add                |  Adds a standard segment that is connected to the currently selected side. The size of the segment depends on the segment addition mode currently selected from the [toolbar](Toolbar); see [Segment Add Modes](#Segment-Add-Modes). |
 | add bot maker      |  Same as _add_, but the new segment is made a robot maker. |
 | add equip maker    |  Same as _add_, but the new segment is made an equip maker (XL only). |
 | add fuel center    |  Same as _add_, but the new segment is made an energy center. |
@@ -79,5 +76,10 @@
 | make wedge         |  (XL-exclusive) Make the current segment a wedge (triangular prism). The selected side is replaced with a line passing through its middle. |
 | make pyramid       |  (XL-exclusive) Make the current segment a pyramid shape. The selected side is replaced with a point. |
 |  |
+
+## Segment Add Modes
+* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddNormal.png)  _Normal_: the new segment will extend 20 units from the side the new segment is created from, and the opposite side will be a 20x20 unit square. With standard 20x20x20 cubes, this results in normal 20x20x20 cubes. default
+* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddExtended.png)  _Extended_: the new segment will preserve the shape of the side it is created from and will extend for as long as the selected segment (based on an average length of a normal from the side)
+* ![icon](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/toolbarAddMirrored.png)  _Mirrored_: the new segment will be a mirror image of the selected segment around the currently selected side 
 
  
