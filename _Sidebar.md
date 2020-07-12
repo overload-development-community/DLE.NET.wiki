@@ -17,7 +17,7 @@
 * [Toolbar](Toolbar)
 * [Texture List](Texture-List)
 * [Status Bar](Status-Bar)
-* [.HOG Editor](HOG-ditor)
+* [.HOG Editor](HOG-Editor)
 * [.POG (Texture) Editor](POG-Editor)
 * [Level Converter](Level-Converter)
 
