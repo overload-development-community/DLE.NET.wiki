@@ -1,4 +1,6 @@
  # Texture Tool
+  [Selection](#Selection) · [Actions](#Actions) · [Alignment](#Alignment) · [Projection](#Projection) · [Lights](#Lights) · [Special behaviors](#Special-behaviors) 
+ 
   
  Textures can only be applied to closed sides (sides not connected to another segment) or [walls](Walls). 
  ## Selection
