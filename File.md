@@ -1,7 +1,7 @@
  # File Menu
  | Text                    |  Description |
 | ----------------------  |  ------------------------------------------------------------------------------------------------------- |
-| New...                  |  Creates a new level. See the [introduction page](Intro) for more information. |
+| New...                  |  Creates a new level. See the [introduction page](Home) for more information. |
 | Open...                 |  Opens an existing .HOG or level file. |
 | Save                    |  Saves the current .HOG or level file. |
 | Save As...              |  Saves the current .HOG or level file under a new name. |
