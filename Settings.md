@@ -1,4 +1,5 @@
  # Settings
+  [Files](#Files) · [Layout](#Layout) · [Renderer](#Renderer) · [Editor](#Editor) · [Visibility](#Visibility) · [Misc](#Misc) 
   
  The following settings may apply instantly or only once they have been saved. Use "save" to save the changed settings, or "revert" to restore the settings from the most recent save. 
  ## Files
