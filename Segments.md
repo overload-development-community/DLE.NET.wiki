@@ -1,5 +1,5 @@
  # Segment Tool
-  [Segment Data](#Segment-Data) · [Segment Functions](#Segment-Functions) · [Segment Groups](#Segment-Groups) · [Side & Point](#Side-Point) · [Properties](#Properties) · [Robot Maker Data](#Robot-Maker-Data) · [Damage Data](#Damage-Data) · [Trigger Data](#Trigger-Data) · [Add & Delete](#Add-Delete) 
+  [Segment Data](#Segment-Data) · [Segment Functions](#Segment-Functions) · [Segment Groups](#Segment-Groups) · [Side & Point](#Side--Point) · [Properties](#Properties) · [Robot Maker Data](#Robot-Maker-Data) · [Damage Data](#Damage-Data) · [Trigger Data](#Trigger-Data) · [Add & Delete](#Add--Delete) 
 
  ## Segment Data
  | Text      |  Description |
