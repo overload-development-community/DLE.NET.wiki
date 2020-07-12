@@ -67,7 +67,7 @@ certain features or objects should be displayed.
 
 
 Left-clicking will select a new point/line/side/segment/object, depending
-on your currently active [selection mode](Selection.mode),
+on your currently active [selection mode](Selection),
 while right-clicking will always select the nearest object.
 
 
@@ -94,7 +94,7 @@ the mouse.
 
 
 Holding `Shift` enables the quick selection mode, which
-can be configured from the [context menu](#Context). It
+can be configured from the [context menu](#Context-Menu). It
 allows you to quickly select any point, line, side or segment 
 (depending on your currently active selection mode) from the mine
 with your mouse by left-clicking or right-clicking. Quick selection
