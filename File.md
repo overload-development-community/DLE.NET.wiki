@@ -6,8 +6,8 @@
 | Save                    |  Saves the current .HOG or level file. |
 | Save As...              |  Saves the current .HOG or level file under a new name. |
 | Edit Mission File       |  Opens the [mission editor](Mission). |
-| Edit Mission HOG...     |  Opens the [.HOG editor](Hogeditor) for the currently open .HOG file. |
-| Edit Textures (POG)...  |  Opens the [.POG editor](Pogeditor) for the currently open level file. |
+| Edit Mission HOG...     |  Opens the [.HOG editor](HOG-Editor) for the currently open .HOG file. |
+| Edit Textures (POG)...  |  Opens the [.POG editor](POG-Editor) for the currently open level file. |
 | Convert Mine to ...     |  Allows converting the current level to another format. |
 | Check Mine              |  Opens the [diagnostic tool](Diagnostics) and checks the mine for potential problems. |
 | Run Level               |  Runs the level in-game. Only D2X-XL supports this feature. |
