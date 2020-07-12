@@ -23,11 +23,12 @@
  Assuming the following default segment orientation (side numbers and point 1 highlighted): 
 <br>
 <br>
- ![https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/basicSegment.png](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/basicSegment.png)
+![https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/basicSegment.png](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/basicSegment.png)
 
- the controls will move the current side as so. 
+the controls will move the current side as so.
 
 <br>
 <br>
+
 ![https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/movement.png](https://github.com/overload-development-community/DLE.NET/blob/master/DLEDotNet/Resources/movement.png)
  
