@@ -91,5 +91,5 @@ Movement actions will move everything that has been marked.
 
 
 
-See the controls under the [Mine View](mineview) page.
+See the controls under the [Mine View](Mine-View) page.
 
