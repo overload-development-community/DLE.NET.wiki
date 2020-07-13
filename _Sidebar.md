@@ -48,5 +48,5 @@
 * [Help](Help)
 
 ### DLE.NET
-* [Contributing](contributing)
+* [Contributing](Contributing)
 
