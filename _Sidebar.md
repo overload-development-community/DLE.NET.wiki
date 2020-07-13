@@ -2,15 +2,13 @@
 * [Glossary](Glossary)
 
  
----
- #### Tutorials
+ ### Tutorials
  * [Level design basics](Level-Design)
 * [Mission design basics](Mission-Design)
 * [Common mistakes](Mistakes)
 
  
----
- #### Editor
+ ### Editor
  * [Mine View & Controls](Mine-View)
 * [Selection](Selection)
 * [Moving Things Around](Movement)
@@ -22,8 +20,7 @@
 * [Level Converter](Level-Converter)
 
  
----
- #### Tools
+ ### Tools
  * [Texture Tool](Texture)
 * [Segment Tool](Segments)
 * [Wall Tool](Walls)
@@ -39,8 +36,7 @@
 * [Curve Generator](Curve-Generator)
 
  
----
- #### Menus
+ ### Menus
  * [File](File)
 * [Edit](Edit)
 * [View](View)
@@ -50,4 +46,7 @@
 * [Join/Separate](Join-Separate)
 * [Tools](Tools)
 * [Help](Help)
+
+### DLE.NET
+* [Contributing](contributing)
 
